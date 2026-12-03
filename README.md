@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Promise Morolake Oluwalade — Developer Portfolio
+
+Personal portfolio website for **Promise Morolake Oluwalade**, a Frontend Developer and aspiring AI Engineer based in Nigeria. Built with a minimal monochrome aesthetic, light/dark theme switching, subtle motion, and responsive accessibility across desktop, tablet, and mobile devices.
+
+## Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router, TypeScript)
+- **UI & Styling:** [React](https://react.dev/), [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/) (`reducedMotion="user"` enabled)
+- **Icons:** [Lucide React](https://lucide.dev/) & custom SVG brand icons
+- **Fonts:** `Geist` & `Geist_Mono` via `next/font/google`
+
+## Features
+
+- **Light & Dark Mode Toggle:** Persisted in `localStorage` with system preference detection and a pre-hydration theme initialization script to avoid theme flashing.
+- **Featured Projects:** Showcases **SupportIQ AI**, **Eco-Route Logistics**, **Order Management Platform (Manage)**, **Synapse**, and **TechHub BOUESTI**, with live demo and repository links (or clear pending placeholders where links are omitted).
+- **Experience & Credentials:** Highlights leadership roles at **TechHub BOUESTI** and **GDGoC BOUESTI**, community involvement, **B.Sc. Computer Science** (BOUESTI), and AI certifications.
+- **Interactive Contact Section:** Includes one-click email copying, social links, and a client-side validated contact form that prepares a pre-filled `mailto:` message.
+- **Downloadable Resume:** Direct PDF resume download from both the Hero and Education sections (`public/Promise_Oluwalade_Resume.pdf`).
+- **SEO & Accessibility:** Semantic landmarks, skip-to-content link, keyboard-accessible navigation drawer, Open Graph & Twitter metadata, `robots.txt`, and `sitemap.xml`.
+
+## Project Structure
+
+```text
+├── public/
+│   └── Promise_Oluwalade_Resume.pdf
+└── src/
+    ├── app/
+    │   ├── globals.css
+    │   ├── layout.tsx
+    │   ├── page.tsx
+    │   ├── robots.ts
+    │   └── sitemap.ts
+    ├── components/
+    │   ├── layout/
+    │   │   ├── Footer.tsx
+    │   │   └── Navbar.tsx
+    │   ├── providers/
+    │   │   └── ThemeProvider.tsx
+    │   ├── sections/
+    │   │   ├── About.tsx
+    │   │   ├── Contact.tsx
+    │   │   ├── Education.tsx
+    │   │   ├── Experience.tsx
+    │   │   ├── Hero.tsx
+    │   │   ├── Projects.tsx
+    │   │   └── Skills.tsx
+    │   └── ui/
+    │       ├── BrandIcons.tsx
+    │       ├── MotionPrimitives.tsx
+    │       ├── ProjectCard.tsx
+    │       └── SectionHeading.tsx
+    └── data/
+        └── portfolio.ts
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js (v20+ / v22+)
+- npm
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation & Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Install dependencies:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. Run the development server:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Available Scripts
 
-## Deploy on Vercel
+| Script | Description |
+| :--- | :--- |
+| `npm run dev` | Start the local Next.js development server |
+| `npm run build` | Build the production application and static routes |
+| `npm run start` | Start the production server after building |
+| `npm run lint` | Run ESLint checks across the codebase |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Customization
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Portfolio Content & Links:** Edit [`src/data/portfolio.ts`](src/data/portfolio.ts) to update your bio, skills, project details, live/GitHub URLs, experience, education, or `siteUrl` for SEO metadata.
+- **Resume PDF:** Replace `public/Promise_Oluwalade_Resume.pdf` with your latest exported CV while keeping the same filename (or update `SITE_CONFIG.resumePath` in `src/data/portfolio.ts`).
+
+## Deployment
+
+This project is ready to deploy on [Vercel](https://vercel.com/):
+
+1. Push the repository to GitHub.
+2. Import the project in Vercel and deploy with default Next.js build settings.
+3. Update `SITE_CONFIG.siteUrl` in `src/data/portfolio.ts` to match your production domain so `sitemap.xml`, `robots.txt`, and Open Graph metadata point to the live URL.
+
+## Contact
+
+- **Email:** [oluwalademorolake@gmail.com](mailto:oluwalademorolake@gmail.com)
+- **GitHub:** [github.com/Promisestay](https://github.com/Promisestay)
+- **LinkedIn:** [linkedin.com/in/oluwalade-promise-b80645298](https://linkedin.com/in/oluwalade-promise-b80645298)
