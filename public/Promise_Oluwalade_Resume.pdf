@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2285 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+/F2 14 Tf (PROMISE MOROLAKE OLUWALADE) Tj T*
+/F1 10 Tf (Frontend Developer | React, Next.js, TypeScript) Tj T*
+(Nigeria \(open to remote\) | +234 913 370 7153 | oluwalademorolake@gmail.com) Tj T*
+(LinkedIn: linkedin.com/in/oluwalade-promise-b80645298 | GitHub: github.com/Promisestay) Tj T*
+() Tj T*
+/F2 11 Tf (PROFESSIONAL SUMMARY) Tj T*
+/F1 10 Tf (Frontend Developer with a B.Sc. in Computer Science \(CGPA 4.11/5.00\), building) Tj T*
+(responsive web applications with React, Next.js, TypeScript, and Tailwind CSS.) Tj T*
+(Led a four-developer team on the TechHub BOUESTI website, placed second at a) Tj T*
+(hackathon, and shipped full-stack AI and web applications.) Tj T*
+() Tj T*
+/F2 11 Tf (TECHNICAL SKILLS) Tj T*
+/F1 10 Tf (Frontend: React, Next.js, TypeScript, JavaScript \(ES6+\), HTML5, CSS3, Tailwind CSS, Bootstrap) Tj T*
+(Backend & APIs: Python, FastAPI, REST API Integration, Axios, Groq API) Tj T*
+(Databases: PostgreSQL, MySQL) Tj T*
+(Tools: Git, GitHub, Vercel, Render, Chrome DevTools, Figma, ESLint, Prettier) Tj T*
+() Tj T*
+/F2 11 Tf (EXPERIENCE) Tj T*
+/F1 10 Tf (Frontend Developer Lead - TechHub BOUESTI \(Nov 2025 - Sep 2026\)) Tj T*
+(- Led a four-developer team building the student website with Next.js & Tailwind CSS.) Tj T*
+(- Reviewed code, built landing and events pages, deployed on Vercel, and handed over.) Tj T*
+(Web Developer Lead - GDGoC BOUESTI \(Aug 2024 - Aug 2025\)) Tj T*
+(- Led web development activities, taught fundamentals, and translated UI/UX designs.) Tj T*
+() Tj T*
+/F2 11 Tf (SELECTED PROJECTS) Tj T*
+/F1 10 Tf (SupportIQ AI - Next.js, FastAPI, PostgreSQL, Groq API \(supportiq-ai-ashen.vercel.app\)) Tj T*
+(Eco-Route Logistics - React, Tailwind CSS, React-Leaflet, OSRM & Nominatim APIs) Tj T*
+(Order Management Platform \(Manage\) - React, Tailwind CSS, REST APIs) Tj T*
+(Synapse \(2nd Place Hackathon\) - React, Tailwind CSS, REST APIs) Tj T*
+(TechHub BOUESTI - Next.js, Tailwind CSS, Vercel \(techub-bouesti.vercel.app\)) Tj T*
+() Tj T*
+/F2 11 Tf (EDUCATION & CERTIFICATIONS) Tj T*
+/F1 10 Tf (B.Sc. Computer Science - BOUESTI, Ikere-Ekiti, Nigeria \(Sep 2026\) | CGPA: 4.11/5.00) Tj T*
+(Google AI Professional Certificate \(Nov 2026\)) Tj T*
+(Learn2Earn AI Engineer Fellowship \(In progress\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002588 00000 n 
+0000002658 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2733
+%%EOF
